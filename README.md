@@ -26,6 +26,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `robotiq_2f85` | Robotiq 2F-85 gripper, MJCF | BSD-2-Clause |
 | `anybotics_anymal_b` | ANYbotics ANYmal B quadruped, MJCF | BSD-3-Clause |
 | `boston_dynamics_spot` | Boston Dynamics Spot quadruped without arm, MJCF | BSD-3-Clause |
+| `franka_panda` | Franka Emika Panda arm with and without hand, MJCF | Apache-2.0 |
 
 ## License
 
