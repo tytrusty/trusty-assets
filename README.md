@@ -10,6 +10,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | Folder | Contents | License |
 |---|---|---|
 | `squeezeball` | soft-core, stiff-skin tetrahedral ball | CC BY 4.0 |
+| `affine_sample` | two-armed torso of primitive shapes, URDF | CC BY 4.0 |
 | `unitree_g1` | Unitree G1 humanoid, 29- and 23-joint URDF and MJCF | BSD-3-Clause |
 | `unitree_h1` | Unitree H1 humanoid, URDF and MJCF | BSD-3-Clause |
 | `anybotics_anymal_c` | ANYbotics ANYmal C quadruped, URDF | BSD-3-Clause |
