@@ -7,7 +7,14 @@ with `trusty.assets.download("<folder>")`, into a local cache.
 Each folder holds one asset and a README describing its contents. Adding an asset: open a
 PR here, then bump the pinned commit in trusty's PR that uses it.
 
+| Folder | Contents | License |
+|---|---|---|
+| `squeezeball` | soft-core, stiff-skin tetrahedral ball | CC BY 4.0 |
+| `unitree_g1` | Unitree G1 humanoid, 29- and 23-joint URDF and MJCF | BSD-3-Clause |
+
 ## License
 
 Licensed under [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). Credit
 "trusty-assets (github.com/tytrusty/trusty-assets)" when you use or redistribute an asset.
+A folder with its own LICENSE file (the robot models, copied from their makers'
+descriptions) is instead under that license.
