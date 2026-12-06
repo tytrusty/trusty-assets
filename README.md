@@ -25,6 +25,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `kuka_iiwa_14` | KUKA LBR iiwa 14 arm, MJCF | BSD-3-Clause |
 | `robotiq_2f85` | Robotiq 2F-85 gripper, MJCF | BSD-2-Clause |
 | `anybotics_anymal_b` | ANYbotics ANYmal B quadruped, MJCF | BSD-3-Clause |
+| `boston_dynamics_spot` | Boston Dynamics Spot quadruped without arm, MJCF | BSD-3-Clause |
 
 ## License
 
