@@ -23,6 +23,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `universal_robots_ur5e` | Universal Robots UR5e arm, MJCF | BSD-3-Clause |
 | `shadow_hand` | Shadow Dexterous Hand E3M5, left and right, MJCF | Apache-2.0 |
 | `kuka_iiwa_14` | KUKA LBR iiwa 14 arm, MJCF | BSD-3-Clause |
+| `robotiq_2f85` | Robotiq 2F-85 gripper, MJCF | BSD-2-Clause |
 
 ## License
 
