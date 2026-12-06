@@ -14,6 +14,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `unitree_h1` | Unitree H1 humanoid, URDF and MJCF | BSD-3-Clause |
 | `anybotics_anymal_c` | ANYbotics ANYmal C quadruped, URDF | BSD-3-Clause |
 | `franka_emika_panda` | Franka Research 3 arm with and without hand, URDF | Apache-2.0 |
+| `wonik_allegro` | Wonik Allegro Hand v3, left and right, URDF | BSD-2-Clause |
 
 ## License
 
