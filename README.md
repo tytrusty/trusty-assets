@@ -19,6 +19,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `unitree_go1` | Unitree Go1 quadruped, MJCF | BSD-3-Clause |
 | `unitree_a1` | Unitree A1 quadruped, MJCF | BSD-3-Clause |
 | `agility_cassie` | Agility Robotics Cassie biped, MJCF | MIT |
+| `universal_robots_ur10e` | Universal Robots UR10e arm, MJCF | BSD-3-Clause |
 
 ## License
 
