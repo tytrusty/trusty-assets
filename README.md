@@ -16,6 +16,7 @@ PR here, then bump the pinned commit in trusty's PR that uses it.
 | `franka_emika_panda` | Franka Research 3 arm with and without hand, URDF | Apache-2.0 |
 | `wonik_allegro` | Wonik Allegro Hand v3, left and right, URDF | BSD-2-Clause |
 | `unitree_go2` | Unitree Go2 quadruped, MJCF | BSD-3-Clause |
+| `unitree_go1` | Unitree Go1 quadruped, MJCF | BSD-3-Clause |
 
 ## License
 
